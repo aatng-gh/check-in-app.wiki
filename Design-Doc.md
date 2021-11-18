@@ -1,6 +1,4 @@
-# Design Doc
-
-## Objects
+# Objects
 ```
 Ticket {
   id: string;
